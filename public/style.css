@@ -1,1 +1,205 @@
-*{box-sizing:border-box}body{margin:0;background:#f1f5f9;color:#17243b;font:16px system-ui,sans-serif}header{background:#14253e;color:white;padding:20px max(5%,calc((100% - 1000px)/2));display:flex;justify-content:space-between;gap:16px}main{max-width:1040px;margin:auto;padding:28px 20px}h1{font-size:clamp(24px,4vw,36px);margin-bottom:8px}p{color:#526178}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:24px 0}.panel,.stat{background:white;border:1px solid #dce4ee;border-radius:12px;padding:20px;margin-bottom:16px}.stat strong{display:block;font-size:30px}h2{margin-top:0;font-size:20px}form{display:grid;gap:14px}label{display:grid;gap:6px;font-weight:600}input,textarea,select,button{font:inherit;padding:10px;border:1px solid #b9c7d7;border-radius:7px}textarea{min-height:80px}button{background:#2458ae;color:white;cursor:pointer;border:0}article{border-top:1px solid #dce4ee;padding:16px 0;overflow-wrap:anywhere}article h3{margin:0}article div{display:flex;gap:10px;flex-wrap:wrap}article button{background:#a32e3b}#message{color:#a32e3b}
+
+/* Configurações gerais */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f1f5f9;
+  color: #1e293b;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Cabeçalho */
+header {
+  background: #142d4e;
+  color: white;
+  padding: 22px max(5%, calc((100% - 1000px) / 2));
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 3px 12px #142d4e25;
+}
+
+header strong {
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+header span {
+  color: #cbdaf0;
+  font-size: 14px;
+}
+
+/* Conteúdo principal */
+main {
+  max-width: 1040px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+h1 {
+  font-size: clamp(26px, 4vw, 36px);
+  margin-bottom: 8px;
+  color: #142d4e;
+}
+
+main > p {
+  color: #64748b;
+  margin-bottom: 28px;
+}
+
+/* Indicadores */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 16px;
+  margin: 25px 0;
+}
+
+.stat {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #2563eb;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 3px 12px #0f172a08;
+}
+
+.stat strong {
+  display: block;
+  font-size: 30px;
+  color: #2563eb;
+}
+
+/* Painéis */
+.panel {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 22px;
+  box-shadow: 0 4px 15px #0f172a08;
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 21px;
+  color: #142d4e;
+}
+
+/* Formulário */
+form {
+  display: grid;
+  gap: 16px;
+}
+
+label {
+  display: grid;
+  gap: 7px;
+  font-weight: 600;
+  color: #334155;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  font: inherit;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #1e293b;
+  outline: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px #2563eb20;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Botões */
+button {
+  font: inherit;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+/* Chamados */
+article {
+  border-top: 1px solid #e2e8f0;
+  padding: 18px 0;
+  overflow-wrap: anywhere;
+}
+
+article h3 {
+  margin: 0;
+  color: #142d4e;
+  font-size: 18px;
+}
+
+article p {
+  color: #64748b;
+}
+
+article div {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+article button {
+  background: #dc3545;
+}
+
+article button:hover {
+  background: #b91c1c;
+}
+
+article select {
+  max-width: 220px;
+}
+
+/* Mensagens */
+#message {
+  color: #dc3545;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px 20px;
+  }
+
+  main {
+    padding: 24px 14px;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+}
